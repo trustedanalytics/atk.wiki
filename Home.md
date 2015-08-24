@@ -16,7 +16,7 @@ The platform is fully extensible through a plugin architecture that allows
 incorporating the full range of analytics and machine learning for any solution
 need in a unified workflow that frees the researchers from the overhead of
 understanding, integrating, and inefficiently iterating across a diversity of
-formats and interfaces.  
+formats and interfaces.
 
 #Python and Data Frame User Interface Summary
 
@@ -35,7 +35,7 @@ application programming interface (API) abstractions, making model development
 (such as creating parallel recommender systems or training classifier and
 clustering models) accessible to a broad population of researchers possessing
 mainstream data science programming skills.
-For more information about Python, see the [Python website](http://www.python.org).  
+For more information about Python, see the [Python website](http://www.python.org).
 
 #Graph Pipeline Summary
 
@@ -56,7 +56,7 @@ performing rich traversal queries, and applying graph-based algorithms.
 Because data scientists often need to iterate analysis using both graph and
 frame representations (for example, applying a clustering algorithm to a vertex
 list with features developed using graph analytics), The ATK provides the
-seamless ability to move between both data representations.  
+seamless ability to move between both data representations.
 
 #Graph Analytics Summary
 
@@ -64,7 +64,7 @@ Fully-scalable graph analytic algorithms are provided for uncovering central
 influences and communities in the data set.
 This ability is useful for exploring the data, as well as for incorporating as
 machine learning features that incorporate the context of an entity in the
-graph, thus creating better, more predictive, machine learning results.  
+graph, thus creating better, more predictive, machine learning results.
 
 ##Machine Learning Summary
 
@@ -77,7 +77,7 @@ powerful new methods of labeling or classifying graph data.
 Examples of other machine learning capabilities provided include recommender
 systems using alternating least squares and conjugate gradient descent, topic
 modeling using Latent Dirchelet Allocation, clustering using K-means, and
-classification using logistic regression.  
+classification using logistic regression.
 
 #Plugins Summary
 
@@ -92,3 +92,4 @@ Plug-ins can be used for a range of purposes, such as developing custom
 algorithms for specialized data types, building custom transformations for
 commonly used functions to get higher performance, or integrating
 other tools to further unify the workflow.
+
