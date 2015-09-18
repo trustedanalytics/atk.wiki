@@ -212,5 +212,4 @@ To generate the documentation manually, to see changes you've made, follow these
     cd doc/build/html
     python2.7 -m SimpleHTTPServer
 ```
-   # then open any browser, go to that machine IP with port 8000
-   #  ie.  10.7.152.51:8000
+   Then open any browser, go to that machine IP with port 8000 (ie.  10.7.152.51:8000)
