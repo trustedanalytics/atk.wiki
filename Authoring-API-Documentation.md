@@ -180,3 +180,37 @@ InstallPath – a string which defines the location of a CommandInstallation.  E
 Class store – global collection of all the classes which have an instance of a CommandInstallation
 
 api_globals – set of all the objects (Types) which belong to the API, whether clientside or serverside
+
+## Building the HTML Docs Manually
+
+To generate the documentation manually, to see changes you've made, follow these instructions.  Each step assumes starting in the root atk/ source folder.
+
+1.  For Scala or API .rst changes in doc-api-examples, rebuild ATK.  For Python edits or .rst changes in the doc folder, this step can be skipped.
+```
+    mvn install -DskipTests -T 8
+```
+
+2.  Start the REST server
+```
+    ./bin/rest-server.sh
+```
+
+3.  Generate the .rst files for the Python API and REST API (as well as the docstubs*.py files)
+```
+    cd python-client/trustedanalytics/doc
+    python2.7 build_docs.py
+```
+
+4. Build the html
+```
+    cd doc
+    make html
+```
+
+5. View in browser on that machine, or start web server to view elsewhere:
+```
+    cd doc/build/html
+    python2.7 -m SimpleHTTPServer
+```
+   # then open any browser, go to that machine IP with port 8000
+   #  ie.  10.7.152.51:8000
