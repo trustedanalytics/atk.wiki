@@ -185,17 +185,17 @@ api_globals – set of all the objects (Types) which belong to the API, whether 
 
 To generate the documentation manually, to see changes you've made, follow these instructions.  Each step assumes starting in the root atk/ source folder.
 
-1.  For Scala or API .rst changes in doc-api-examples, rebuild ATK.  For Python edits or .rst changes in the doc folder, this step can be skipped.
+1. For Scala or API .rst changes in doc-api-examples, rebuild ATK.  For Python edits or .rst changes in the doc folder, this step can be skipped.
 ```
     mvn install -DskipTests -T 8
 ```
 
-2.  Start the REST server
+2. Start the REST server
 ```
     ./bin/rest-server.sh
 ```
 
-3.  Generate the .rst files for the Python API and REST API (as well as the docstubs*.py files)
+3. Generate the .rst files for the Python API and REST API (as well as the docstubs*.py files)
 ```
     cd python-client/trustedanalytics/doc
     python2.7 build_docs.py
