@@ -3,7 +3,7 @@
 The Python client must 'connect' to an ATK server before it can be used.  Here is the 'connect' process described by the method's documentation:
 
 ```
->>> print ia.connect.__doc__
+>>> print ta.connect.__doc__
 
     Connect to the trustedanalytics ATK server.
 
@@ -37,8 +37,8 @@ The Python client must 'connect' to an ATK server before it can be used.  Here i
 To use the default settings provided by the env and/or conf:
 
 ```
-import intelanalytics as ia
-ia.connect()
+import trustedanalytics as ta
+ta.connect()
 ```
 
 To connect to a specific server:
