@@ -187,7 +187,7 @@ api_globals – set of all the objects (Types) which belong to the API, whether 
 
 To generate the documentation manually, to see changes you've made, follow these instructions.  **Each step assumes starting in the root atk/ source folder.**
 
-1. For Scala or API .rst changes in doc-api-examples, rebuild ATK.  For Python edits or .rst changes in the doc folder, this step can be skipped.
+1. For any scala changes or API .rst changes in `doc-api-examples/`, rebuild ATK.  For Python edits or .rst changes in the `doc/`, this step can be skipped.
     ```
     mvn install -DskipTests -T 8
     ```
