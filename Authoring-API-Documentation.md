@@ -185,7 +185,7 @@ api_globals – set of all the objects (Types) which belong to the API, whether 
 
 ## Building the HTML Docs Manually
 
-To generate the documentation manually, to see changes you've made, follow these instructions.  Each step assumes starting in the root atk/ source folder.
+To generate the documentation manually, to see changes you've made, follow these instructions.  **Each step assumes starting in the root atk/ source folder.**
 
 1. For Scala or API .rst changes in doc-api-examples, rebuild ATK.  For Python edits or .rst changes in the doc folder, this step can be skipped.
     ```
@@ -203,15 +203,27 @@ To generate the documentation manually, to see changes you've made, follow these
     python2.7 build_docs.py
     ```
 
-4. Build the html
+4. Build the html*
     ```
     cd doc
     make html
     ```
 
-5. View in browser on that machine, or start web server to view elsewhere:
+    *- If you have trouble with step #4, you may not have sphinx (the rendering tool) or its dependencies installed:
+
+    ```
+    pip2.7 install sphinx
+    pip2.7 install numpydoc
+    ```
+
+5. View the html in a browser on that machine:  `file:///path/to/your/atk/doc/build/html/html.index`
+
+    To view in a browser on a different machine, start a simple web server with these commands:
     ```
     cd doc/build/html
     python2.7 -m SimpleHTTPServer
     ```
-    Then open any browser, go to that machine IP with port 8000 (ie.  10.7.152.51:8000
+    Then open any browser, go to that machine IP with port 8000 (ie.  10.7.152.51:8000)
+
+
+
